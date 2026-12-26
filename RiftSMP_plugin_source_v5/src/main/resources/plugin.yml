@@ -1,0 +1,15 @@
+name: RiftSMP
+version: '1.4.0'
+main: dev.rift.RiftPlugin
+api-version: '1.21'
+commands:
+  rift: {description: Open the Rift menu}
+  ability1: {description: Use your first ability}
+  ability2: {description: Use your second ability (needs a kill)}
+  withdraw: {description: Turn your equipped Rift back into a shard}
+  tasks: {description: Show your task progress}
+  complete: {description: "Complete a task for a player", usage: "/complete <player> <rift>", permission: rift.admin}
+  cooldown: {description: Reset your cooldowns, permission: rift.admin}
+  riftrecipe: {description: Edit a legendary recipe, usage: "/riftrecipe <mirrorfang|headsman>", permission: rift.admin}
+permissions:
+  rift.admin: {default: op}

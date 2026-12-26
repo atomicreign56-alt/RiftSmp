@@ -1,0 +1,63 @@
+# Damage is in health points (2 = one heart). Cooldowns are in seconds.
+# Restart the server after editing.
+skill2-needs-player-kill: true   # false = a mob kill also counts
+skill2-uses-up-kill: false       # true = each use of ability 2 costs one kill
+drop-shard-on-death: true
+rifts:
+  chrono:
+    name: Chrono
+    color: aqua
+    slots: 2
+    passive: "Haste"
+    task: {type: MINE, target: DEEPSLATE_REDSTONE_ORE, amount: 40}
+    skill1: {name: Time Slip, damage: 5, cooldown: 20, radius: 4}
+    skill2: {name: Rewind, damage: 8, cooldown: 70, radius: 5}
+  hunter:
+    name: Hunter
+    color: green
+    slots: 2
+    passive: "Speed"
+    task: {type: KILL, target: SKELETON, amount: 30}
+    skill1: {name: Mark, damage: 5, cooldown: 18, radius: 3}
+    skill2: {name: Execute, damage: 10, cooldown: 55, radius: 3}
+  berserk:
+    name: Berserker
+    color: red
+    slots: 2
+    passive: "Strength below half health"
+    task: {type: KILL, target: PIGLIN_BRUTE, amount: 3}
+    skill1: {name: War Cry, damage: 5, cooldown: 22, radius: 6}
+    skill2: {name: Rampage, damage: 8, cooldown: 75, radius: 5}
+  mirage:
+    name: Mirage
+    color: light_purple
+    slots: 1
+    passive: "Invisible while sneaking"
+    task: {type: KILL, target: ENDERMAN, amount: 20}
+    skill1: {name: Swap, damage: 4, cooldown: 20, radius: 3}
+    skill2: {name: Vanish Strike, damage: 9, cooldown: 65, radius: 6}
+  magnet:
+    name: Magnet
+    color: gray
+    slots: 2
+    passive: "Pulls in dropped items"
+    task: {type: MINE, target: IRON_ORE, amount: 64}
+    skill1: {name: Repel, damage: 4, cooldown: 18, radius: 6}
+    skill2: {name: Collapse, damage: 8, cooldown: 60, radius: 8}
+  leech:
+    name: Leech
+    color: dark_red
+    slots: 1
+    passive: "Regeneration below 40% health"
+    task: {type: KILL, target: ZOMBIE, amount: 50}
+    skill1: {name: Drain, damage: 6, cooldown: 20, radius: 3}
+    skill2: {name: Blood Nova, damage: 7, cooldown: 70, radius: 6}
+legendaries:
+  mirrorfang:
+    damage: 8
+    cooldown: 30
+    window: 3          # seconds the parry stays ready
+  headsman:
+    damage: 8
+    low-health-damage: 12   # target below 30% health
+    cooldown: 45
